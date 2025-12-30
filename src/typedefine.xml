@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Types>
+	<Type name="Position">
+		<Params>
+			<Param name="altitude" type="float64" unit=""/>
+			<Param name="latitude" type="float64" unit=""/>
+			<Param name="longitude" type="float64" unit=""/>
+		</Params>
+	</Type>
+	<Type name="AirGuideMsg">
+		<Params>
+			<Param name="guide_target_position" type="Position" unit=""/>
+			<Param name="publisher_id" type="uint64" unit=""/>
+			<Param name="receiver_id" type="uint64" unit=""/>
+		</Params>
+	</Type>
+	<Type name="CSMapPoint">
+		<Params>
+			<Param name="id" type="uint64"/>
+			<Param name="point" type="CSVector4D"/>
+		</Params>
+	</Type>
+	<Type name="CSMapRegion">
+		<Params>
+			<Param name="id" type="uint64"/>
+			<Param name="points" type="CSVector4D[]"/>
+		</Params>
+	</Type>
+	<Type name="EntityDamageInfo">
+		<Params>
+			<Param name="weapon_type" type="string" unit=""/>
+			<Param name="damage_percent" type="float64" unit=""/>
+			<Param name="target_type" type="string" unit=""/>
+			<Param name="is_effective_hit" type="bool" unit=""/>
+			<Param name="target_id" type="uint64" unit=""/>
+			<Param name="weapon_id" type="uint64" unit=""/>
+		</Params>
+	</Type>
+	<Type name="AirLockInteractMsg">
+		<Params>
+			<Param name="publisher_id" type="uint64" unit=""/>
+			<Param name="publisher_location" type="Position" unit=""/>
+			<Param name="receiver_id" type="uint64" unit=""/>
+		</Params>
+	</Type>
+	<Type name="CSVector2D">
+		<Params>
+			<Param name="x" type="float64"/>
+			<Param name="y" type="float64"/>
+		</Params>
+	</Type>
+	<Type name="CSVector3D">
+		<Params>
+			<Param name="x" type="float64"/>
+			<Param name="y" type="float64"/>
+			<Param name="z" type="float64"/>
+		</Params>
+	</Type>
+	<Type name="CSVector4D">
+		<Params>
+			<Param name="x" type="float64"/>
+			<Param name="y" type="float64"/>
+			<Param name="z" type="float64"/>
+			<Param name="w" type="float64"/>
+		</Params>
+	</Type>
+	<Type name="CSMapPath">
+		<Params>
+			<Param name="id" type="uint64"/>
+			<Param name="points" type="CSVector4D[]"/>
+		</Params>
+	</Type>
+</Types>
+

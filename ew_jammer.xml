@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModelInfo id="" name="ew_jammer" displayName="ew_jammer" dllName="jammer_model" hasGeoInfo="true" category="ATOMIC_ENTITY" multiples="">
+	<Parameters>
+		<Parameter name="InstanceName" type="string" displayName="名称" usage="init,output" value="" unit=""/>
+		<Parameter name="ForceSideID" type="uint16" displayName="所属阵营" usage="init,output" value="" unit=""/>
+		<Parameter name="ModelID" type="string" displayName="模型类型ID" usage="init,output" value="" unit=""/>
+		<Parameter name="KeyMessages" type="string[]" displayName="关键信息" usage="output" value="" unit=""/>
+		<Parameter name="ID" type="uint64" displayName="ID" usage="init,output" value="" unit=""/>
+		<Parameter name="State" type="uint16" displayName="模型状态" usage="output" value="" unit=""/>
+
+		<!-- 初始化参数 -->
+		<Parameter name="init_longitude" type="float64" displayName="init_longitude" usage="init" value="0" unit=""/>
+		<Parameter name="init_latitude" type="float64" displayName="init_latitude" usage="init" value="0" unit=""/>
+		<Parameter name="init_altitude" type="float64" displayName="init_altitude" usage="init" value="0" unit=""/>
+		<Parameter name="init_speed_mod" type="float64" displayName="init_speed_mod" usage="init" value="0" unit=""/>
+		<Parameter name="init_pitch" type="float64" displayName="init_pitch" usage="init" value="0" unit=""/>
+		<Parameter name="init_yaw" type="float64" displayName="init_yaw" usage="init" value="0" unit=""/>
+		<Parameter name="init_load_plane_id" type="uint64" displayName="init_load_plane_id" usage="init" value="0" unit=""/>
+				  <!-- 输入参数 -->
+		<Parameter name="TargetList" usage="input" type="EntityOutputInfo" displayName="目标信息" value="" unit=""/>
+		<Parameter name="RadarInfo" usage="input" type="EntityOutputInfo" displayName="受害者雷达信息" value="" unit=""/>
+		<Parameter name="JammerInfo" usage="input" type="EntityOutputInfo" displayName="干扰机载机信息" value="" unit=""/>
+		<Parameter name="JammerParas" usage="input" type="EquipDataParams" displayName="干扰机装备参数" value="" unit=""/>
+		<Parameter name="VictimRadarParams" usage="input" type="EquipDataParams" displayName="受害者雷达装备参数" value="" unit=""/>
+		  
+		  <!-- 输出参数 -->
+		<Parameter name="jammer_power" usage="output" type="float64" displayName="干扰机功率" value="" unit=""/>
+	</Parameters>
+
+</ModelInfo>
+

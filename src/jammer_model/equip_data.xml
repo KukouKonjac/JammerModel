@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModelInfo>
+	<Parameters>
+		<!--天线相关参数-->
+		<Parameter name="frequency" display_name="工作频率" value="1000" unit="mhz"/>
+		<Parameter name="scan_mode" display_name="波束扫描模式" value="3" unit=""/>
+		<Parameter name="ebs_mode" display_name="波束操纵自由度" value="3" unit=""/>
+		<Parameter name="scan_stabilization" display_name="波束扫描稳定性" value="3" unit=""/>
+		<Parameter name="min_range" display_name="探测最小距离" value="100" unit="m"/>
+		<Parameter name="max_range" display_name="探测最大距离" value="200000" unit="m"/>
+		<Parameter name="min_azScan" display_name="最小扫描方位角" value="0" unit="deg"/>
+		<Parameter name="max_azScan" display_name="最大扫描方位角" value="90" unit="deg"/>
+		<Parameter name="min_elScan" display_name="最小扫描俯仰角" value="0" unit="deg"/>
+		<Parameter name="max_elScan" display_name="最大扫描俯仰角" value="90" unit="deg"/>
+		<Parameter name="ebs_elSteeringLimit" display_name="波束方位角操纵极限" value="0.2" unit="deg"/>
+		<Parameter name="ebs_azSteeringLimit" display_name="波束俯仰角操纵极限" value="0.2" unit="deg"/>
+		<Parameter name="ebs_elLossExponnet" display_name="波束俯仰角损失指数" value="1" unit=""/>
+		<Parameter name="ebs_azLossExponnet" display_name="波束方位角损失指数" value="1" unit=""/>
+		<Parameter name="AZSteeringLoss" display_name="波束方位角操纵损失" value="1" unit=""/>
+		<Parameter name="ELsteeringLoss" display_name="波束俯仰角操纵损失" value="1" unit=""/>
+		<Parameter name="min_altitude" display_name="探测最小相对高度" value="150" unit="m"/>
+		<Parameter name="max_altitude" display_name="探测最大相对高度" value="20000" unit="m"/>
+		
+		<!--天线增益图相关参数-->
+		<Parameter name="gain" display_name="最大增益" value="35" unit="dB"/>
+		<Parameter name="beamwidth" display_name="波束宽度" value="5" unit="deg"/>
+		<Parameter name="pattern_type" display_name="天线图类型" value="0" unit=""/>
+		
+		<!--目标检测器相关参数-->
+		<Parameter name="threshold" display_name="最大增益" value="15" unit=""/>
+		<Parameter name="isUseSwerling" display_name="是否使用swerling检测器" value="1" unit=""/>
+		<Parameter name="isUseSwerlingTable" display_name="是否使用swerling表格" value="1" unit=""/>
+		<Parameter name="Pfa" display_name="虚警率" value="0.000001" unit=""/>
+		<Parameter name="NumberPulsesIntergrated" display_name="脉冲累计个数" value="10" unit=""/>
+
+		<!--发射机相关参数-->
+		<Parameter name="peak_power" display_name="峰值功率" value="100" unit="w"/>
+		<Parameter name="DC" display_name="占空比" value="1" unit=""/>
+		<Parameter name="trans_beam_tilt" display_name="发射机波束倾斜角度" value="10" unit="deg"/>
+		<Parameter name="pulse_compression_ration" display_name="脉冲压缩比率" value="22.5" unit="deg"/>
+		<Parameter name="PRI" display_name="脉冲重复间隔" value="1250" unit="usec"/>
+		<Parameter name="pulse_width" display_name="脉冲宽度" value="25" unit="usec"/>
+	    <Parameter name="trans_internal_loss" display_name="发射机内部损耗" value="0" unit="db"/>
+		
+		<!--接收机相关参数-->
+		<Parameter name="recei_frequency" display_name="接收机中心频率" value="2" unit="mhz"/>		
+		<Parameter name="bandwidth" display_name="带宽" value="2" unit="mhz"/>
+		<Parameter name="recei_beam_tilt" display_name="接收机波束倾斜角度" value="10" unit="deg"/>
+	    <Parameter name="recei_internal_loss" display_name="接收机内部损耗" value="2" unit="db"/>
+		<Parameter name="noise_power" display_name="噪声功率" value="-160" unit="dbw"/>
+	    <Parameter name="hits_to_track_m" display_name="雷达捕获跟踪目标的需求m value="2" unit="db"/>
+		<Parameter name="hits_to_track_n" display_name="雷达捕获跟踪目标的需求n" value="5" unit="dbw"/>		
+	</Parameters>
+</ModelInfo>
+
